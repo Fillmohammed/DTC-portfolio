@@ -67,7 +67,7 @@ section.blk{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
 .grid.wide{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 .card{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:14px;overflow:hidden;padding:0;cursor:pointer;font:inherit;color:inherit;transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-3px);box-shadow:0 10px 24px -14px rgba(0,0,0,.35)}
-.card .im{aspect-ratio:4/5;background:var(--soft);overflow:hidden}.card .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.card .im{aspect-ratio:4/5;background:var(--soft);overflow:hidden}.card .im video{width:100%;height:100%;object-fit:cover;display:block}.pv video{width:100%;border-radius:10px;border:1px solid var(--line);display:block;background:#000}.card .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
 .tx{aspect-ratio:4/5;border-radius:0;background:#16181D;color:#F3F1EC;padding:18px 16px;display:flex;flex-direction:column;justify-content:space-between}
 .tx .f{font:700 10.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#FF8A62}
 .tx .h{font:800 clamp(17px,1.9vw,21px)/1.15 "Bricolage Grotesque",sans-serif}
@@ -673,6 +673,8 @@ So if you're interested in my wealth-building formula where you can make passive
 
 const IMG={"s-review2yr":"img/stepprs-two-year-review.jpg","s-clock":"img/stepprs-clock-in.jpg","s-dad":"img/stepprs-gift-dad.jpg","s-onjob":"img/stepprs-on-the-job.jpg","s-limp":"img/stepprs-limp-home.jpg","s-native":"img/stepprs-native-2pm.jpg","u-sixcup":"img/ultima-six-cups.jpg","u-mocktail":"img/ultima-mocktail.jpg","u-habit":"img/ultima-habit.jpg","sg-swap":"img/spacegoods-swap.jpg","sg-apology":"img/spacegoods-apology.jpg"};
 const byId=Object.fromEntries(C.map(c=>[c.id,c]));
+const VID={"s-heel":{src:"video/heel-ad.mp4",poster:"video/heel-ad-poster.jpg"}};
+byId['s-heel'].format='Animated video (2D)';byId['s-heel'].blurb='The full script, animated: the heel, the plantar fascia and the knee explain the problem, then the insole shows how it fixes it.';
 
 /* YouTube ads that ran */
 const YTC=[
@@ -684,7 +686,7 @@ const YTC=[
 const GROUPS=[
  {t:"YouTube ads",d:"Ran on real budgets for a high-ticket property education business. Numbers from the Google Ads video report.",items:YTC.map(y=>({kind:"yt",...y}))},
  {t:"Static ads",d:"Spec work for DTC brands.",items:["s-clock","s-dad","s-onjob","s-review2yr","s-limp","u-mocktail","u-habit","sg-apology","sg-swap"].map(id=>({kind:"c",id}))},
- {t:"Video scripts",d:"UGC, AI animation and founder-led. Spec work, with hooks to test and the full script.",items:["s-flat","s-heel","u-sixcup","sg-lied"].map(id=>({kind:"c",id}))},
+ {t:"Video scripts",d:"UGC, animation and founder-led. Spec work, with hooks to test and the full script.",items:["s-flat","s-heel","u-sixcup","sg-lied"].map(id=>({kind:"c",id}))},
  {t:"Long-form native",d:"A story-led native ad. Spec work.",items:[{kind:"c",id:"s-native"}]},
  {t:"Ad breakdowns",d:"Other brands' ads, taken apart to find what's working and what's missing.",wide:1,items:[{kind:"bd"}]}
 ];
@@ -694,7 +696,7 @@ function cardHTML(it){
   if(it.kind==='yt')return `<button class="card" data-yt-open="${it.id}"><div class="tx yt"><span class="f">${esc(it.format)}</span><span class="h">"${esc(it.hook)}"</span><span class="s">${it.cs?'Full case study →':'Read the script →'}</span></div><div class="c"><b>${esc(it.title)}</b><span class="m"><span class="ran">Ran</span>Property education</span><span class="kpi">${esc(it.kpi)}</span></div></button>`;
   if(it.kind==='bd')return `<button class="card" data-bd><div class="im" style="aspect-ratio:16/10;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#000">${["img/stepprs-existing-egg.jpg","img/stepprs-existing-12hr.jpg","img/stepprs-existing-14hr.jpg"].map(s=>`<img src="${s}" alt="" loading="lazy">`).join('')}</div><div class="c"><b>Stepprs: 3 of their ads, broken down</b><span class="m">Format, angle, awareness level and what's missing</span></div></button>`;
   const c=byId[it.id];
-  const face=IMG[c.id]?`<div class="im"><img src="${esc(IMG[c.id])}" alt="${esc(c.title)}, ${esc(c.format)}" loading="lazy"></div>`:vidFace(c);
+  const face=VID[c.id]?`<div class="im"><video src="${VID[c.id].src}" poster="${VID[c.id].poster}" muted loop playsinline autoplay preload="none" aria-label="${esc(c.title)} animated ad"></video></div>`:IMG[c.id]?`<div class="im"><img src="${esc(IMG[c.id])}" alt="${esc(c.title)}, ${esc(c.format)}" loading="lazy"></div>`:vidFace(c);
   return `<button class="card" data-open="${c.id}">${face}<div class="c"><b>${esc(c.title)}</b><span class="m"><span class="spec">Spec</span>${esc(c.brand)} · ${esc(c.format)}</span></div></button>`;
 }
 document.getElementById('groups').innerHTML=GROUPS.map(g=>`<div class="group"><div class="ghead"><h3>${esc(g.t)}</h3><span class="n">${g.items.length}</span><p>${esc(g.d)}</p></div><div class="grid${g.wide?' wide':''}">${g.items.map(cardHTML).join('')}</div></div>`).join('');
@@ -717,7 +719,7 @@ function openCreative(id){
   document.getElementById('cd-tag').innerHTML=`<span class="spec">Spec work</span>`;
   document.getElementById('cd-t').textContent=c.title;
   document.getElementById('cd-m').textContent=`${c.brand} · ${c.format}`;
-  let h=`<div class="dgrid"><div class="pv">${IMG[c.id]?`<img src="${esc(IMG[c.id])}" alt="${esc(c.title)}">`:vidFace(c)}</div><div>`;
+  let h=`<div class="dgrid"><div class="pv">${VID[c.id]?`<video src="${VID[c.id].src}" poster="${VID[c.id].poster}" controls playsinline preload="metadata"></video><p class="small" style="margin:8px 0 0">Tap play for sound. My script and concept, animated in 2D.</p>`:IMG[c.id]?`<img src="${esc(IMG[c.id])}" alt="${esc(c.title)}">`:vidFace(c)}</div><div>`;
   h+=`<p class="small" style="margin-top:0">${esc(c.blurb)}</p>`;
   h+=Object.entries(c.strat||{}).map(([k,v])=>`<p class="kv"><b>${esc(k)}</b>${esc(v)}</p>`).join('');
   h+=`</div></div>`;
@@ -754,7 +756,7 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-close]')){e.target.closest('dialog').close();return}
   if(e.target.tagName==='DIALOG')e.target.close();
 });
-[cd,lb].forEach(d=>d.addEventListener('close',()=>{if(lastFocus)lastFocus.focus()}));
+[cd,lb].forEach(d=>d.addEventListener('close',()=>{d.querySelectorAll('video').forEach(v=>v.pause());if(lastFocus)lastFocus.focus()}));
 }
 </script>
 </body>
