@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Filali | Portfolio | Full-Stack Marketer &amp; Creative Strategist</title>
+<meta name="description" content="Mohammed Filali, full-stack marketer and creative strategist. Case studies from ads that ran on real budgets, plus DTC spec work sorted by ad type.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#FBFAF7,#121315);--card:light-dark(#FFFFFF,#1B1C1F);--soft:light-dark(#F2F0EA,#202125);
+--ink:light-dark(#16181D,#EDEBE6);--mute:light-dark(#62666E,#A3A6AD);--line:light-dark(#E3E0D8,#2E3035);
+--money:light-dark(#0B7A4B,#4CC98E);--acc:light-dark(#D9481C,#FF7A50);--spec:light-dark(#7A5A00,#E8C15A);--specbg:light-dark(#FFF4CF,#3A3115)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;line-height:1.08;margin:0 0 .4em;text-wrap:balance;letter-spacing:-.01em}
+h1{font-size:clamp(38px,6vw,64px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:clamp(19px,2.3vw,23px);font-weight:600}
+p{margin:0 0 .9em}a{color:inherit}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}.col{max-width:760px}
+.kicker{font:700 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--acc);margin-bottom:10px;display:flex;gap:10px;align-items:center}
+.kicker b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--acc);color:#fff;font-size:12px;letter-spacing:0}
+.mutep{color:var(--mute)}.small{font-size:13.5px;color:var(--mute);line-height:1.5}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font:600 14.5px Inter,sans-serif;text-decoration:none;cursor:pointer}
+.btn.o{background:transparent;color:var(--ink)}
+.btn svg{width:16px;height:16px;fill:currentColor}
+a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.spec{display:inline-block;font:700 10.5px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:4px;background:var(--specbg);color:var(--spec)}
+.ran{display:inline-block;font:700 10.5px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:4px;background:color-mix(in srgb,var(--money) 14%,transparent);color:var(--money)}
+section.blk{padding:clamp(48px,7vw,88px) 0;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* top bar */
+.top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px}
+.top .nm{font:800 17px "Bricolage Grotesque",sans-serif;text-decoration:none;margin-right:auto}
+.top nav{display:flex;gap:2px}.top nav a{font:500 14px Inter,sans-serif;text-decoration:none;padding:8px 12px;border-radius:999px;color:var(--mute)}.top nav a:hover{color:var(--ink);background:var(--soft)}
+.top .btn{min-height:38px;padding:0 14px;font-size:13.5px}
+@media(max-width:620px){.top nav{display:none}}
+
+/* intro */
+.intro{padding:clamp(40px,7vw,80px) 0 clamp(40px,6vw,64px)}
+.role{font:600 clamp(17px,2.2vw,21px) Inter,sans-serif;margin:0 0 22px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px;max-width:760px;margin:0 0 30px}
+.ch{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;text-decoration:none}
+.ch .ic{flex:none;width:36px;height:36px;border-radius:9px;background:var(--soft);display:grid;place-items:center}.ch .ic svg{width:18px;height:18px;fill:var(--ink)}
+.ch small{display:block;font:600 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.ch span{display:block;font-weight:600;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ch .cp{margin-left:auto;flex:none;font:600 12px Inter,sans-serif;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 12px;cursor:pointer;min-height:32px}
+.about{max-width:680px;font-size:18px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin:28px 0 12px}
+.stats div{background:var(--card);padding:18px 16px}
+.stats b{display:block;font:700 clamp(24px,3.4vw,34px) "JetBrains Mono",monospace;color:var(--money);letter-spacing:-.02em;line-height:1.1}
+.stats span{font-size:14px;color:var(--mute)}
+@media(max-width:600px){.stats{grid-template-columns:1fr}}
+.jump{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+
+/* portfolio */
+.group{margin-top:44px}
+.ghead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;border-bottom:1.5px solid var(--ink);padding-bottom:10px;margin-bottom:18px}
+.ghead h3{margin:0;font-weight:800}.ghead .n{font:700 13px "JetBrains Mono",monospace;color:var(--mute)}
+.ghead p{flex-basis:100%;margin:2px 0 0;font-size:14.5px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:16px}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{display:flex;flex-direction:column;text-align:left;border:1px solid var(--line);background:var(--card);border-radius:14px;overflow:hidden;padding:0;cursor:pointer;font:inherit;color:inherit;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 10px 24px -14px rgba(0,0,0,.35)}
+.card .im{aspect-ratio:4/5;background:var(--soft);overflow:hidden}.card .im img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.tx{aspect-ratio:4/5;border-radius:0;background:#16181D;color:#F3F1EC;padding:18px 16px;display:flex;flex-direction:column;justify-content:space-between}
+.tx .f{font:700 10.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:#FF8A62}
+.tx .h{font:800 clamp(17px,1.9vw,21px)/1.15 "Bricolage Grotesque",sans-serif}
+.tx .s{font:500 12px Inter,sans-serif;color:#B9BBC0}
+.tx.yt{background:#0E3B28}.tx.yt .f{color:#7FE0B0}
+.card .c{padding:12px 14px 14px;display:grid;gap:6px}
+.card .c b{font-size:15px;line-height:1.3}.card .c .m{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:12.5px;color:var(--mute)}
+.card .kpi{font:700 13px "JetBrains Mono",monospace;color:var(--money)}
+
+/* case studies */
+.cs{margin-top:40px;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.cs-h{padding:clamp(20px,3.4vw,32px);border-bottom:1px solid var(--line)}
+.cs-h .rank{font:700 12px "JetBrains Mono",monospace;letter-spacing:.1em;color:var(--acc);text-transform:uppercase;margin-bottom:8px}
+.cs-h .line{font:600 13px "JetBrains Mono",monospace;color:var(--mute);margin-bottom:6px}
+.cs-h h3{font-size:clamp(23px,3vw,32px);font-weight:800;margin:0}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-bottom:1px solid var(--line)}
+.kpis.k4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.kpis div{padding:16px clamp(12px,2vw,20px)}.kpis div+div{border-left:1px solid var(--line)}
+.kpis small{display:block;font:600 11px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.kpis b{display:block;font:700 clamp(17px,2.2vw,22px) "JetBrains Mono",monospace;letter-spacing:-.02em;margin-top:2px}
+.kpis b.g{color:var(--money)}
+@media(max-width:760px){.kpis,.kpis.k4{grid-template-columns:repeat(2,minmax(0,1fr))}.kpis div{border-top:1px solid var(--line)}.kpis div+div{border-left:0}.kpis div:nth-child(even){border-left:1px solid var(--line)}}
+.cs-b{padding:clamp(20px,3.4vw,32px);display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,40px)}
+@media(max-width:860px){.cs-b{grid-template-columns:1fr}}
+.lbl{font:700 11.5px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:0 0 10px}
+.proof{display:block;width:100%;padding:8px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:zoom-in;margin:0 0 10px}
+.proof img{display:block;width:100%;height:auto;border-radius:4px}
+.why p{font-size:16.5px}.why p.lbl{font-size:11.5px}
+.pv .tx{border-radius:10px}
+@media(max-width:560px){.grid,.grid.wide{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tx{padding:12px}.tx .h{font-size:15px}.card .c{padding:10px}.card .c b{font-size:13.5px}.card .kpi{font-size:11.5px}}
+.aw{display:inline-block;font:600 12.5px Inter,sans-serif;border:1px solid var(--line);border-radius:999px;padding:4px 12px;margin-bottom:14px}
+details.ad{border-top:1px solid var(--line)}
+details.ad summary{cursor:pointer;list-style:none;padding:16px clamp(20px,3.4vw,32px);font:600 15px Inter,sans-serif;display:flex;align-items:center;gap:10px;min-height:52px}
+details.ad summary::-webkit-details-marker{display:none}
+details.ad summary::before{content:"+";font:700 18px "JetBrains Mono",monospace;color:var(--acc);width:16px}
+details.ad[open] summary::before{content:"–"}
+.script{white-space:pre-line;font-size:16px;line-height:1.65;padding:0 clamp(20px,3.4vw,32px) 26px;max-width:760px}
+.note{border-left:3px solid var(--line);padding:2px 0 2px 12px;font-size:13.5px;color:var(--mute);margin:12px 0}
+
+/* outro */
+.outro{display:grid;grid-template-columns:150px minmax(0,1fr);gap:28px;align-items:center}
+.outro img{width:150px;height:190px;object-fit:cover;object-position:top;border-radius:14px;border:1px solid var(--line)}
+@media(max-width:560px){.outro{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--line);padding:26px 0 40px;font-size:13px;color:var(--mute)}
+
+/* dialog */
+dialog{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0;width:min(880px,94vw);max-height:92vh;border-radius:16px}
+dialog::backdrop{background:rgba(10,11,13,.72)}
+.dh{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:16px 20px;display:flex;gap:14px;align-items:flex-start}
+.dh h2{font-size:clamp(21px,3vw,28px);margin:6px 0 2px}.dh .meta{font-size:13px;color:var(--mute)}
+.xb{margin-left:auto;flex:none;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:22px;cursor:pointer}
+.db{padding:20px}
+.dgrid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:22px;align-items:start}
+@media(max-width:640px){.dgrid{grid-template-columns:1fr}.dgrid .pv{max-width:240px}}
+.pv img{width:100%;border-radius:10px;border:1px solid var(--line);display:block}
+.kv{margin:0 0 12px}.kv b{display:block;font:700 11.5px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+.db h4{font:700 12px "JetBrains Mono",monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin:26px 0 10px}
+.db ol{padding-left:22px}.db ol li{margin-bottom:6px}
+.scr{white-space:pre-line;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;font-size:15.5px}
+.scr .who{font:700 12px "JetBrains Mono",monospace;color:var(--acc);text-transform:uppercase}
+.dirn{font-style:italic;color:var(--mute);font-size:14px}
+.sb{width:100%;border-collapse:collapse;font-size:14.5px;margin:10px 0}
+.sb th,.sb td{border-top:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+.sb th{font:700 11px "JetBrains Mono",monospace;text-transform:uppercase;letter-spacing:.06em;color:var(--mute)}
+@media(max-width:640px){.sb thead{display:none}.sb tr{display:grid;border-top:1px solid var(--line);padding:8px 0}.sb td{border:0;padding:3px 0}.sb td::before{content:attr(data-l);display:block;font:700 10.5px "JetBrains Mono",monospace;text-transform:uppercase;color:var(--mute)}}
+.bd{border-top:1px solid var(--line);padding:18px 0}
+.bd .row{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px}
+@media(max-width:560px){.bd .row{grid-template-columns:1fr}.bd .row img{max-width:200px}}
+.bd img{width:100%;border-radius:8px;border:1px solid var(--line)}
+#lb .db img{display:block;max-width:100%;height:auto;margin:auto}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="nm" href="#top">Mohammed Filali</a>
+  <nav aria-label="Sections"><a href="#portfolio">Portfolio</a><a href="#case-studies">Case studies</a><a href="#contact">Contact</a></nav>
+  <a class="btn" href="mailto:mohammed@filalisystems.com">Email me</a>
+</div></header>
+
+<main id="top">
+
+<!-- ===== 01 INTRO ===== -->
+<section class="intro" id="contact"><div class="wrap">
+  <h1>Mohammed Filali</h1>
+  <p class="role">Full-Stack Marketer &amp; Creative Strategist</p>
+
+  <div class="contact">
+    <div class="ch">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7zm16 2.8-8 5-8-5V17h16z"/></svg></span>
+      <a href="mailto:mohammed@filalisystems.com" style="text-decoration:none;min-width:0"><small>Email</small><span>mohammed@filalisystems.com</span></a>
+      <button class="cp" data-copy="mohammed@filalisystems.com">Copy</button>
+    </div>
+    <a class="ch" href="https://www.linkedin.com/in/mohammed-filali-67a3301a3/" target="_blank" rel="noopener">
+      <span class="ic"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.7-2 4 0 4.7 2.6 4.7 6V21h-4v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></span>
+      <div><small>LinkedIn</small><span>Mohammed Filali</span></div>
+    </a>
+  </div>
+
+  <div class="about">
+    <p>Direct-response copywriter since 2020. I spent 4 years writing the YouTube ads and emails for a high-ticket property education business.</p>
+    <p>Now I'm bringing the same research to DTC brands. I dig until I find why people buy, then turn it into ads.</p>
+  </div>
+
+  <div class="stats">
+    <div><b>$535K</b><span>in ad spend behind ads I wrote</span></div>
+    <div><b>£3.7M</b><span>in tracked sales from my ads and emails</span></div>
+    <div><b>3+ years</b><span>some of my YouTube ads stayed the control</span></div>
+  </div>
+  <p class="small">These results come from info products. My DTC work is spec work, and every piece of it is labelled.</p>
+
+  <div class="jump"><a class="btn" href="#case-studies">See the case studies</a><a class="btn o" href="#portfolio">Browse the portfolio</a></div>
+</div></section>
+
+<!-- ===== 02 PORTFOLIO ===== -->
+<section class="blk" id="portfolio"><div class="wrap">
+  <div class="kicker"><b>02</b> Portfolio</div>
+  <h2>My work, sorted by ad type</h2>
+  <p class="mutep col">The YouTube ads ran on real budgets. The DTC work (Stepprs, Ultima Replenisher, Spacegoods) is spec: built from real research, not paid, not run. Tap any piece to see the thinking, the hooks and the script.</p>
+  <div id="groups"></div>
+</div></section>
+
+<!-- ===== 03 CASE STUDIES ===== -->
+<section class="blk" id="case-studies"><div class="wrap">
+  <div class="kicker"><b>03</b> Case studies</div>
+  <h2>Ads that ran on real budgets</h2>
+  <p class="mutep col">All from the same high-ticket property education business, sold on the phone. Biggest number first. Names are blacked out under NDA.</p>
+
+  <!-- CS 1 -->
+  <article class="cs" id="cs-1">
+    <div class="cs-h">
+      <div class="rank">Case study 01</div>
+      <div class="line">Property education | YouTube ads | Account started at 0 ads</div>
+      <h3>$518,000 in revenue in 5 months, from an account with 0 ads</h3>
+    </div>
+    <div class="kpis">
+      <div><small>Revenue</small><b class="g">$518,000</b></div>
+      <div><small>Ad spend</small><b>$103,119</b></div>
+      <div><small>Revenue ROI</small><b class="g">402%</b></div>
+      <div><small>CTR</small><b>0.48%</b></div>
+      <div><small>Calls booked</small><b>528</b></div>
+    </div>
+    <div class="cs-b">
+      <div>
+        <p class="lbl">Proof</p>
+        <button class="proof" data-zoom="img/account-zero-ads.jpg" data-alt="Ad tracking sheet, August to December: $103,119 ad spend, 5,401,591 impressions, 0.48% CTR, 4,983 leads, 528 calls booked"><img src="img/account-zero-ads.jpg" alt="Ad tracking sheet, August to December: $103,119 ad spend, 5,401,591 impressions, 0.48% CTR, 4,983 leads, 528 calls booked" loading="lazy"></button>
+        <button class="proof" data-zoom="img/account-zero-revenue.jpg" data-alt="Same sheet: $518,000 revenue, $442,883 cash, profit every month, 402% revenue ROI" style="max-width:420px"><img src="img/account-zero-revenue.jpg" alt="Same sheet: $518,000 revenue, $442,883 cash, profit every month, 402% revenue ROI" loading="lazy"></button>
+        <p class="small">The client's ad tracking sheet, August to December. Numbers exactly as the sheet tracked them. Tap to enlarge.</p>
+      </div>
+      <div class="why">
+        <p class="lbl">Why it worked</p>
+        <p>The account had 0 ads when I took it over. And property was a niche I'd never written for.</p>
+        <p>So I started with the sales calls. What prospects said, in their own words, before they ever bought.</p>
+        <p>Two things kept coming up. They were sick of property gurus pushing them into a webinar. And they were scared the taxman would walk off with most of what they made.</p>
+        <p>Those two became the ads. Agree with the guru suspicion they already had. Then show them how to keep more of what their properties earn.</p>
+        <p>The P/L column was green from the first month. Spend went from £5,844 in August to £35,303 in December, and every month still made money.</p>
+        <p class="note">Case studies 02 and 03 break down two of the YouTube ads I wrote for this business.</p>
+      </div>
+    </div>
+  </article>
+
+  <!-- CS 2 -->
+  <article class="cs" id="cs-2">
+    <div class="cs-h">
+      <div class="rank">Case study 02</div>
+      <div class="line">Property education | YouTube ad | Tax angle | 3:37</div>
+      <h3>4,342,856 impressions on £35,920 in spend</h3>
+    </div>
+    <div class="kpis k4">
+      <div><small>Impressions</small><b class="g">4,342,856</b></div>
+      <div><small>Views</small><b>826,587</b></div>
+      <div><small>Spend</small><b>£35,920.66</b></div>
+      <div><small>Avg. CPV</small><b>£0.043</b></div>
+    </div>
+    <div class="cs-b">
+      <div>
+        <p class="lbl">Proof</p>
+        <button class="proof" data-zoom="img/video-report-circled.jpg" data-alt="Google Ads video report. Row 4: Free Training - How To Start and Even Scale Your Property Portfolio Without Paying Taxes Legitimately, 4,342,856 impressions, 826,587 views, £35,920.66"><img src="img/video-report-circled.jpg" alt="Google Ads video report. Row 4: Free Training - How To Start and Even Scale Your Property Portfolio Without Paying Taxes Legitimately, 4,342,856 impressions, 826,587 views, £35,920.66" loading="lazy"></button>
+        <p class="small">Google Ads video report. This ad is row 4, "How To Start &amp; Even Scale Your Property Portfolio Without Paying Taxes Legitimately". Tap to enlarge.</p>
+      </div>
+      <div class="why">
+        <p class="lbl">Why it worked</p>
+        <span class="aw">Awareness level: problem aware</span>
+        <p>These investors already knew tax was eating their rental profit. They just didn't know why it had got so much worse.</p>
+        <p>The ad opens with "Stop." and the promise they wanted: legally pay little to no tax on your property portfolio.</p>
+        <p>Then it names the reason. Section 24. Since 2016, if your properties sit in your own name, you can't offset your mortgage interest, so you're taxed 40% on your gross rent. They'd felt that hit. Hardly anyone had explained it to them in one breath.</p>
+        <p>The bucket with a hole in the bottom, with the government standing underneath holding a cup, turns a tax rule into something you can picture.</p>
+        <p>Next it handles the objection before they can think it: this isn't tax evasion or some dodgy loophole.</p>
+        <p>And the ask is small. A free on-demand training they can watch as many times as they like and share with their partner.</p>
+      </div>
+    </div>
+    <details class="ad"><summary>Read the full ad script</summary><div class="script" data-yt="1"></div></details>
+  </article>
+
+  <!-- CS 3 -->
+  <article class="cs" id="cs-3">
+    <div class="cs-h">
+      <div class="rank">Case study 03</div>
+      <div class="line">Property education | YouTube ad | Anti-guru angle | 5:53</div>
+      <h3>1,808,721 impressions on £9,127 in spend</h3>
+    </div>
+    <div class="kpis k4">
+      <div><small>Impressions</small><b class="g">1,808,721</b></div>
+      <div><small>Views</small><b>169,359</b></div>
+      <div><small>Spend</small><b>£9,126.81</b></div>
+      <div><small>Avg. CPV</small><b>£0.054</b></div>
+    </div>
+    <div class="cs-b">
+      <div>
+        <p class="lbl">Proof</p>
+        <button class="proof" data-zoom="img/video-report-circled.jpg" data-alt="Google Ads video report. Row 5: Free Training - How To Start A Property Portfolio Without The BS Sales Tactics and Misleading Advice, 1,808,721 impressions, 169,359 views, £9,126.81"><img src="img/video-report-circled.jpg" alt="Google Ads video report. Row 5: Free Training - How To Start A Property Portfolio Without The BS Sales Tactics and Misleading Advice, 1,808,721 impressions, 169,359 views, £9,126.81" loading="lazy"></button>
+        <p class="small">Same video report. This ad is row 5, "How To Start A Property Portfolio Without The BS Sales Tactics &amp; Misleading Advice". Tap to enlarge.</p>
+        <button class="proof" data-zoom="img/slack-yt-ads.png" data-alt="Client in Slack asking for the best performing YouTube ads for a new ads partner" style="max-width:360px;margin-top:16px"><img src="img/slack-yt-ads.png" alt="Client in Slack asking for the best performing YouTube ads for a new ads partner" loading="lazy"></button>
+        <p class="small">When the owner brought in a new ads partner, he came to me first for the best performing YouTube ads.</p>
+      </div>
+      <div class="why">
+        <p class="lbl">Why it worked</p>
+        <span class="aw">Awareness level: solution aware, very sophisticated market</span>
+        <p>These people had seen every "no money down" pitch going. Another promise would have bounced right off them.</p>
+        <p>So the first line agrees with what they already suspected: the property gurus you see online are talking complete shit.</p>
+        <p>A skeptic doesn't need convincing that gurus lie. He needs someone willing to say it out loud.</p>
+        <p>Then it tells them what nobody wants to hear. You can't build a long-term portfolio with no money down. Saying the unpopular thing is what made everything after it believable.</p>
+        <p>The middle is the viewer's own life. Trading time for money in a corporate job, and not being able to quit because the family needs that salary.</p>
+        <p>The close answers the fear they have about every guru ad. This isn't a webinar, there's no 2-hour personal story, and there's nothing to buy on the page. Then "what's the catch?" gets a straight answer.</p>
+      </div>
+    </div>
+    <details class="ad"><summary>Read the full ad script</summary><div class="script" data-yt="0"></div></details>
+  </article>
+</div></section>
+
+<!-- ===== OUTRO ===== -->
+<section class="blk"><div class="wrap">
+  <div class="outro">
+    <img src="img/mohammed.jpg" alt="Mohammed Filali">
+    <div>
+      <h2>Got a product and an ad you're stuck on?</h2>
+      <p class="col">Send me both. I'll come back with new concepts built from your customers' words, and why I think each one can work.</p>
+      <div class="jump"><a class="btn" href="mailto:mohammed@filalisystems.com">mohammed@filalisystems.com</a><a class="btn o" href="https://www.linkedin.com/in/mohammed-filali-67a3301a3/" target="_blank" rel="noopener">LinkedIn</a></div>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  Mohammed Filali · Full-Stack Marketer &amp; Creative Strategist. Ad and revenue results come from info-product clients and ran on YouTube. DTC pieces are spec work. Any names, reviews or quotes inside the spec creatives are placeholders, not real customers.
+</div></footer>
+
+<dialog id="cd" aria-labelledby="cd-t"><div class="dh"><div><div id="cd-tag"></div><h2 id="cd-t"></h2><div class="meta" id="cd-m"></div></div><button class="xb" data-close aria-label="Close">×</button></div><div class="db" id="cd-b"></div></dialog>
+<dialog id="lb" aria-label="Enlarged image"><div class="dh"><div class="meta" id="lb-c" style="padding-top:10px"></div><button class="xb" data-close aria-label="Close">×</button></div><div class="db"><img id="lb-i" alt=""></div></dialog>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const P=t=>esc(t).replace(/\n/g,'<br>');
+
+const HEEL_HOOKS=["Hey, I'm your heel.","It's 6 a.m. You haven't stood up yet. And I'm already dreading it. Hi, I'm your heel.","Hey, I'm your heel. Want to know why I only stab you in the morning?","Hey, I'm your heel. The stretches aren't the problem. The twelve hours after them are."];
+const HEEL_SCRIPT=[["Heel","Hey, I'm your heel. That stab on your first step out of bed. The limp when you get up after sitting. That's not me giving out. That's me taking your full weight with nothing under me."],["Plantar fascia","Your heel's right. Hi, I'm your plantar fascia. I'm the band that runs from your heel to your toes and holds up your arch. All night, I tighten up. Then you stand, and I get yanked awake. And for the rest of your shift, every step pulls on me in the same spot."],["Knee","And that ache in your knee you didn't have last year? That's me. You've been walking differently to protect your heel, and I've been picking up the slack."],["Plantar fascia","The stretches help. But they can't hold us up for twelve hours. And those soft gel insoles feel great for a few weeks, then go flat."],["Stepprs insole","That's why Stepprs built me with a podiatrist who's spent 20 years making insoles. Hi, I'm Stepprs Massage Insoles.\nMy arch cradle is firm, so it holds your arch up and keeps its shape. My massage nodes move the pressure off your heel. And my base absorbs the shock, so every step lands softer.\nOver a million people walk on me. Dean said his first shift on me was his first in years with zero heel pain by hour eight.\nTrim me to fit the shoes you already own.\nWear me for ninety days. If your heel doesn't feel the difference, you get your money back.\nTap the link below.\nYour stretches handle the morning. I handle the twelve hours after."]];
+const FLAT_HOOKS=["Okay, let's answer the biggest question. Do they go flat?","If you sit in your car for ten minutes after every shift before you can drive home, watch this.","Stop buying softer insoles. Soft is why your feet still hurt at hour nine.","Visual only: she presses a thumb into the old gel insole and it stays flat, then into the Stepprs and it springs back. Text: \"left: 3 weeks old. right: [6 months] old.\" Then: \"That's the whole answer.\""];
+const FLAT_SCRIPT=`Okay, let's answer the biggest question. Do they go flat?
+I've had these massage insoles in my work shoes for [6 MONTHS] of 12 hour shifts. They have not flattened out. They have not slid around. The arch has not budged.
+And I've tried everything. The gel ones from the pharmacy. The $60 ones from the kiosk. They feel great for a few weeks. Then they go flat, and by hour nine I'm limping.
+These are built different. The arch is firm, so it holds its shape. And these little massage nodes take the pressure off your heel.
+It feels like a tiny foot massage every time I take a step.
+There's no plastic or silicone in it, so my feet don't get hot. And it doesn't make my shoe tight.
+Most importantly, my feet don't feel wrecked after my shift. I used to sit in my car for 10 minutes before I could drive home. Now I just get in and drive.
+They're $27 a pair.
+That's less than half what I paid at the kiosk.
+And you get 90 days to try them. So wear them for a whole month of shifts. If they go flat, get your money back.
+I never want to take mine out. It literally feels like I'm walking on clouds.
+So if your feet are killing you by the end of the day, if you dread long shifts, or you've got plantar fasciitis and nothing's worked... honestly, these are a game changer.
+You can only get them on the Stepprs site, so I'll leave the link below they do sell out, so grab yours while they're in stock.`;
+const NATIVE=`For three years I blamed my age for something that was two weeks old.
+I almost signed away 31 years of nursing over it.
+Then a retired nurse sat me down on my own back step, took a ballpoint pen,
+and drew two circles on the bottom of my foot.
+That's the photo. I took it that night so I wouldn't forget.
+If you work on your feet and you've started doing the math
+on how many more years you can keep it up, please read this.
+
+My name is Diane. I'm 56.
+I've been a nurse on the same medical floor for 31 years.
+Charge nurse for the last 14.
+I'm the one who knows where the good tape is hidden.
+I'm the one the new grads come find at 3 a.m. when a family is yelling in the hallway.
+And for most of those years, I could beat any 24-year-old
+on that unit down the hall to a call light.
+I liked that they knew it.
+
+Somewhere around 53, two o'clock started happening.
+Mornings were fine. Lunch was fine.
+Then around two in the afternoon it turned into a different day.
+Not a sharp pain. More like the floor had gotten harder.
+Like I was standing directly on the tile, and the tile was winning.
+I started doing math.
+How many more trips to the supply room before seven.
+Whether I could send Kayla instead.
+I sent Kayla a lot. She's 26 and she never once complained.
+I think she thought I was pulling rank.
+
+I told myself what you'd tell yourself.
+You're 56, Diane. This is what 56 feels like.
+I did get checked. I'm a nurse, I'm not stupid.
+My doctor is a good doctor. He did the X-rays.
+He did the bloodwork. He pressed on everything.
+"It's all clean. You're 56 and you're on hard tile twelve hours a day.
+Some of this is just mileage. Rest when you can."
+I've said "rest when you can" to patients for three decades.
+I know exactly what it means.
+It means we've run out of things to look at.
+
+Everybody else had an answer though.
+"Get the gel ones. It's like walking on a pillow."
+"You need real support. Go get properly fitted."
+"Compression socks. Changed my life."
+"Honestly? Maybe it's time to go part-time."
+(That was my sister. We're fine now.)
+
+I tried all of it. The gel ones are the ones I remember, because they worked.
+First shift in them, I got to seven p.m. and realized
+I hadn't sent Kayla anywhere all day.
+I texted my daughter from the parking garage: "I think I fixed it."
+Shift six, I was leaning on the med cart at two o'clock,
+pretending to read a label.
+I never texted her the update.
+
+That's how the drawer started.
+Bottom drawer of the cabinet by my back door, under the one with the batteries.
+Four pairs of the blue gel ones.
+Three pairs of memory foam.
+The hard ones a running store fitted me for. Sixty dollars. Like standing on a rock by lunch.
+A two-pack from an app that smelled like a new tire.
+A pair of heel cups.
+Eleven pairs. $183. I added it up one night and wished I hadn't.
+I kept them because throwing them out meant admitting I'd paid for nothing.
+
+And around that drawer, a whole quiet system grew up:
+✘ Getting to work 40 minutes early for the parking spot by the door
+✘ Charting on one leg with the other foot resting on its toes, like a flamingo
+✘ Sheet-pan dinners, because I couldn't face the stove after standing all day
+✘ Shoes by the bed, so my feet never touched the bare floor
+✘ Telling my granddaughter "maybe when it cools off" about the zoo. It was April.
+
+Then in March I printed a transfer form.
+Utilization review. A desk, a headset, no patients.
+I filled in everything but the signature
+and left it on the kitchen counter for two weeks.
+I wasn't tired of nursing.
+I had just decided my feet had retired before I did.
+
+Roz trained me my first year on the floor.
+She did 38 years on that same tile, retired at 70,
+and still walks faster than I do.
+She came by on a Sunday to borrow my folding table for a church sale.
+I was in the garage getting it when I heard her from the back hall.
+"Diane. I was looking for a pen. What in the world is this?"
+She had the drawer open.
+She was laughing. Then she picked one up, a blue gel one, and she stopped.
+She pressed her thumb into the heel and held it out to me.
+"Count."
+I counted to five. The dent from her thumb was still sitting there.
+"Where are the ones you wore yesterday?"
+My work shoes were right there by the door.
+She pulled the insole out of the left one like she was pulling a chart.
+Same thing. Flat as a placemat at the heel.
+You could see exactly where I stand.
+"How old are these?"
+"Two weeks. Maybe."
+"Honey. In three years of this, did anybody ever look in your shoes?"
+Nobody had.
+My doctor looked at my feet. The store fitted my feet.
+I had looked at my own feet in the bathtub every night for three years.
+"They sell these on how they feel when you squeeze them in the aisle," she said.
+"Soft sells. But you weigh a lot more than your thumb does.
+Every shift you press a little more out of them, and it doesn't come back.
+By the second week there's a mat under you and nothing else."
+"So why am I fine in the morning?"
+"Anybody's fine on a mat for six hours. It catches up with you at two."
+"Sit down. Sock off."
+I sat on the back step. She'd found her pen by then.
+She drew a circle on my heel. Then one on the ball of my foot.
+Two red patches I'd looked at in the bathtub every night for three years
+and never once thought about.
+"That's all of you," she said. "Twelve hours, on two spots the size of a jar lid.
+The rest of your foot is just along for the ride."
+"We circle things on patients so we can see if they're getting worse.
+You know that. Nobody ever circled this."
+I didn't say anything.
+"You didn't run out at two o'clock, Diane. Your insoles did.
+You've just been taking the blame for them."
+Then she said the thing I wrote on that transfer form after she left:
+"You don't have 56-year-old feet. You have two-week-old insoles."
+
+The villain here isn't my doctor. He checked what he's trained to check.
+It's that every insole in that drawer was built to win the first thirty seconds.
+The squeeze in the aisle. The first lap around the store.
+Nobody stands in the aisle for eleven hours.
+
+Roz took that same pen
+and wrote me a list on the back of the transfer form.
+What to look for, from a woman who did 38 years:
+✅ Press the arch. It should push back, not sink
+✅ Something that spreads your weight out, so it isn't all sitting on your heel
+✅ Soft enough on top to stand on for twelve hours
+✅ Fits the shoes you already own
+✅ Doesn't cook your feet
+✅ They'll take it back if it ends up in the drawer
+Under the list she wrote one word. Stepprs.
+"My daughter-in-law put me on them. She's on her feet at the plant all day.
+Don't thank me yet. Do the thumb thing when they come."
+
+I ordered one pair that night. $27.
+I'll be honest about why. It wasn't faith.
+They have a 90-day money-back guarantee,
+and I figured the worst case was pair number twelve.
+They came in a flat mailer. I did the thumb thing standing at the mailbox.
+The arch pushed back.
+Firmer under there than anything in my drawer,
+with rows of little raised bumps across it, and some give under the heel.
+
+Roz's list, one by one:
+✅ A firm arch cradle that held its shape when I pressed it
+✅ Massage nodes (the bumps) that spread the pressure around instead of leaving it all on my heel and arch
+✅ A cushioned base underneath, so it's firm without being a rock
+✅ Trim-to-fit. I cut along the dotted line with kitchen scissors and they went straight into my work shoes
+✅ A breathable top layer, so my feet aren't cooking by noon
+✅ 90 days to change my mind
+
+The first two shifts felt strange. I'm telling you because Roz told me.
+You can feel the bumps. It isn't bad. It's just new.
+Shift three, I noticed something at 4:40 in the afternoon.
+I was halfway to the supply room, by myself,
+and Kayla called down the hall, "Do you want me to get that?"
+Two o'clock had come and gone, and I'd missed it.
+
+I want to be straight with you.
+These did not make me 35.
+They're insoles. They're not medicine, and nobody should tell you they are.
+After twelve hours my feet are tired. I still sit down heavy when I get home.
+But "tired" and "I can't do this job anymore" are two different things.
+For three years I couldn't tell them apart.
+
+I'm on month five with the same pair.
+I did the thumb thing again last week. Still pushes back.
+The transfer form went in the shredder. I copied the list first.
+I park wherever there's a spot.
+We had tacos on a Tuesday.
+And in June I took Nora to the zoo.
+The giraffes are at the very far end. I know because I walked there.
+She fell asleep in the car on the way home. I didn't.
+The drawer has batteries in it now.
+
+These are other people's words, not mine:
+"After a few hours, I forgot that they were even there." Jackie
+"My first pair is over a year old and it is still so good." Sally A., carer
+"the first few days was a bit weird as I've never worn insoles before.
+but after OMG" Tiffanie M.
+
+If you have a drawer like mine, I need you to hear this.
+It is not proof that your feet are done.
+Tonight, pull the insole out of the shoes you wore today.
+Press your thumb into the heel. Count to five.
+If the dent is still looking back at you,
+you already know what's been under you since lunch.
+Stepprs gives you 90 days.
+If they end up in your drawer, send them back and get your money back.
+That's a better deal than any of my eleven pairs ever gave me.
+Tap below to see the ones Roz wrote down.
+
+P.S. "Aren't these the same as the cheap ones online?"
+I asked Roz the same thing. I had a cheap two-pack sitting in my drawer.
+I pressed both. I'd rather you do that yourself than take my word for it,
+and you have 90 days to do it.
+
+P.P.S. "Will they fit my shoes?"
+They're trim-to-fit, women's 6 to 16 and men's 5 to 15. Mine took about a minute.
+
+P.P.P.S. If anything is swollen, numb or sharp, see your doctor first.
+Mine ruled out the scary things before anybody looked in my shoes.
+Do it in that order.`;
+
+const U_HOOKS=["If you're reaching for a second coffee at 2pm, you might just be missing these.","Drinking more water won't fix it if you're missing these.","Your body uses six electrolytes every single day. A lot of drinks only give you two or three.","Stop buying electrolytes that taste like salt water.","Visual hook: slide four glasses aside. On-screen text: \"Is your electrolyte drink missing these?\""];
+const U_SCRIPT=[["d","Stand behind the six glasses. Tap each sticky note as you name it."],["s","If you drink water all day and still feel drained, you need sodium. It's what helps your body hold on to that water."],["s","If you want your heart and muscles doing their job all day long, you need potassium."],["s","If you want your body to unwind after a crazy day, you need magnesium."],["s","If you want your cells turning food into energy, you need phosphorus."],["s","If you want your fluids balanced and your digestion on track, you need chloride."],["s","And if you want strong bones and teeth, you need calcium."],["d","Slide four glasses away so only Sodium and Potassium are left."],["s","A lot of electrolyte drinks are mostly these two. Loaded with salt, or sugar."],["s","Ultima has all six in one stick. Zero sugar, zero calories, and only 55 milligrams of sodium, so it doesn't taste like salt water."],["d","Hold up the bag."],["s","It's not made for running a marathon. It's made for a regular Tuesday: work, errands, school pickup, or that 3pm meeting."],["d","Take a sip, react."],["s","[Your favorite flavor] is my afternoon drink now, instead of a second coffee. Check the link below and try the variety pack."]];
+const U_PROD=`<h4>Creator direction</h4><p>Adapt the wording to your own voice, but keep the six electrolyte lines in this order and keep every health claim as written. Lines in parentheses are directions, not lines to say. Must mention: all 6 electrolytes, zero sugar, and 55 mg of sodium made for everyday hydration, with the label on screen.</p>
+<h4>Shooting specifications</h4><ul><li>Must film in good lighting</li><li>Film all content vertically, in a 9:16 aspect ratio</li><li>Add an extra 1-3 seconds to the beginning and end of all raw clips</li><li>Please turn off all ACs, fans, and other loud devices while filming</li><li>Please do NOT add any FILTERS or COLOR GRADING to your submitted content.</li><li>Avoid wearing clothing with logos</li><li>Please keep your background clean and/or aesthetic</li></ul>
+<h4>Storyboard and shot list</h4><table class="sb"><thead><tr><th>Shot</th><th>Note</th></tr></thead><tbody>
+<tr><td data-l="Shot"><b>Six-Cup Demo</b></td><td data-l="Note" style="font:16px 'Source Serif 4',serif;color:inherit">Shoot on a tripod, waist-up, standing behind a clean kitchen counter with six clear glasses of water in a row. Put a sticky note on each glass, in this order from left to right. Write the electrolyte name in big letters and its job underneath: SODIUM / holds water in, POTASSIUM / heart + muscles, MAGNESIUM / unwind, PHOSPHORUS / energy, CHLORIDE / digestion, CALCIUM / bones + teeth. Can also send over additional voiceovers without video. 1 full take of the script, plus 1 faster take. Script sample in the next section: please adapt to your own unique voice.</td></tr>
+<tr><td data-l="Shot"><b>Hooks</b></td><td data-l="Note" style="font:16px 'Source Serif 4',serif;color:inherit">5 hooks required, each filmed as its own clip with the six glasses in frame.</td></tr>
+<tr><td data-l="Shot"><b>Unboxing</b></td><td data-l="Note" style="font:16px 'Source Serif 4',serif;color:inherit">No VO needed. 1 unboxing, no editing needed.</td></tr>
+<tr><td data-l="Shot"><b>Product shots</b></td><td data-l="Note" style="font:16px 'Source Serif 4',serif;color:inherit">No VO needed. 5 clips: the bag and stick packs on the counter, fanning the stick packs toward the camera, a close-up of the Supplement Facts panel (hold on magnesium, 25% DV), pouring a stick pack into a glass of water, the mixed drink in natural light.</td></tr>
+<tr><td data-l="Shot"><b>Product usage</b></td><td data-l="Note" style="font:16px 'Source Serif 4',serif;color:inherit">No VO needed. 3 clips: pouring all six glasses into one bottle, shaking the bottle, first sip and reaction.</td></tr></tbody></table>
+<div class="miss">Placeholder: the original six-cup visual reference image from the brief goes here.</div>`;
+const U_CLAIMS=`<ul><li>Do say: all 6 electrolytes, zero sugar, zero calories, 55 mg of sodium, made for everyday hydration.</li><li>Don't say "clinical dose", or that Ultima cures, treats or prevents anything.</li><li>Don't name other electrolyte brands or show their packaging.</li><li>Don't promise skin, anti-aging or weight-loss results in this video.</li><li>Don't talk about building muscle, performance or workouts. Ultima is everyday hydration.</li></ul><p class="warn">All individual health claims and comparative statements remain subject to brand approval and substantiation.</p>`;
+const LIED=[["We lied in our ads.","The founder on the left talks to camera, serious, arms crossed. The founder on the right stands still.","'⚠️ WE' then 'LIED'"],["Here's what actually happened.","The founder on the right leans in slightly and talks to camera.","'ACTUALLY' then 'HAPPENED'"],["We said it would replace your morning coffee.","The founder on the left talks, holding up one finger.","'REPLACE' then 'COFFEE'"],["People are replacing their energy drinks too.","The founder on the right talks, holds up three fingers, then opens his hand. A customer review card floats in.","'ENERGY DRINKS' then 'too'"],["We said it tastes good.","The founder on the left talks with a small shrug.","'TASTES' then 'GOOD'"],["Customers say the chocolate one tastes like a creamy hot chocolate. Six flavours, one scoop, thirty seconds.","The founder on the right talks, smiling and nodding.","'HOT CHOCOLATE' then 'SIX' then 'ONE SCOOP'"],["We told everyone 40% off was the best offer we could give.","The founder on the left talks, palm up, confident.","'40%' then 'BEST' then 'EVER'"],["Then our team made too many batches and we can't keep up in the warehouse. So it's up to 58% off, plus five free gifts and free express delivery.","The founder on the right talks, rubbing the back of his neck, half laughing.","'TOO MANY' then '58%' then 'FIVE FREE'"],["So which side's telling the truth?","The founder on the left turns his head to look at the founder on the right.","'TRUTH'"],["Try it for sixty days. If you don't feel more focused and energised, you get your money back. Even on an empty bag.","The founder on the right looks back at him, then turns to the camera.","'SIXTY' then 'FOCUSED' then 'EMPTY BAG'"],["That one's true.","The founder on the left nods.","'TRUE'"],["Links below.","Both founders point down toward the bottom of the frame.","'LINKS' then 'BELOW'"]];
+
+const C=[
+{id:"s-heel",brand:"Stepprs",p:"stepprs",title:"Hey, I'm Your Heel",format:"AI-animated video concept",cats:["AI Animation","Creative Strategy"],blurb:"Personifying the problem mechanism to make it entertaining and easier to understand.",
+ strat:{"Customer profile":"Someone experiencing recurring heel discomfort who works long shifts, already stretches and has purchased insoles that did not meet their expectations.","Research insight":"Customers repeatedly seek explanations about what is happening inside their feet and why previous solutions have failed.","Creative premise":"Personify the heel, plantar fascia and knee to explain the problem through an entertaining conversation. Introduce the insole as the proposed solution.","Why it should work":"It educates them in an entertaining way: what's going on inside the foot and why the other solutions failed. The talking body parts stop the scroll, the script uses the words this audience uses on forums to describe the problem, and it backs the stretches and the doctor's advice instead of going against them.","Testing hypothesis":"An entertaining explanation of the problem mechanism may generate stronger interest than another conventional product advertisement."},
+ hooks:HEEL_HOOKS,hookNote:'Each hook flows into "That stab on your first step out of bed."',script:{type:"cast",rows:HEEL_SCRIPT},
+ warn:"The medical explanations and product claims require appropriate substantiation before commercial use. The customer quote (Dean) and user count are illustrative and must be verified."},
+{id:"s-flat",brand:"Stepprs",p:"stepprs",title:"Do They Go Flat?",format:"Objection-driven UGC",cats:["UGC Scripts","Creative Strategy"],blurb:"Addressing the frustration of buying insoles that lose their support over time.",
+ strat:{"Customer profile":"A nurse or shift worker who has already purchased insoles that lost their cushioning or support.","Customer objection":"How long will these insoles actually last?","Buying argument":"Most insoles are only cushion, so they feel good for a few weeks and then flatten. Stepprs pairs a firm arch cradle that holds its shape with massage nodes that move pressure off the heel and arch.","Creative premise":"Address durability concerns through a relatable creator-led story and product comparison. One creator films herself, selfie-style or with her phone propped up, insole in hand, and tells her story.","Testing hypothesis":"Addressing disappointment with previously purchased insoles may resonate with prospects who are already solution aware."},
+ hooks:FLAT_HOOKS,hookNote:'Each hook flows into "I\'ve had these massage insoles in my work shoes for..."',script:{type:"text",text:FLAT_SCRIPT},
+ warn:"Illustrative creator dialogue. The personal experience, durability claims and bracketed details are placeholders to verify. Not an authentic customer testimonial."},
+{id:"s-review2yr",brand:"Stepprs",p:"stepprs",title:"Two-Year Review",format:"Static",cats:["Static Ads"],blurb:"Two years in and they still haven't gone flat.",
+ strat:{"Angle":"Addressing concerns about insoles losing their shape over time.","Audience":"People disappointed by previously purchased insoles that flattened within weeks.","Why it should work":"A customer's long-term result answers \"do they go flat?\" better than any claim the brand could make."},warn:"Any review shown in the creative must be a real, verified customer review before launch."},
+{id:"s-clock",brand:"Stepprs",p:"stepprs",title:"Clock-In vs. Clock-Out",format:"Static, cardboard sign",cats:["Static Ads"],blurb:"Feel the same at clock-out as at clock-in.",
+ strat:{"Angle":"The desired experience of maintaining comfort throughout a working shift.","Audience":"Shift workers on their feet 10 to 12 hours a day.","Why it should work":"The shift itself is the before and after, and a handwritten sign looks like a post, not an ad, which grabs attention."}},
+{id:"s-dad",brand:"Stepprs",p:"stepprs",title:"The Gift That Fixes Dad's Feet",format:"Native static, text thread",cats:["Static Ads","Creative Strategy"],blurb:"Exploring an alternative buyer: adult children shopping for their parents.",
+ strat:{"Angle":"Purchasing insoles for someone you care about.","Audience":"Adult children shopping for parents who work on their feet and won't buy insoles for themselves.","Why it should work":"A text thread looks native in the feed, and it opens a second buyer the account isn't speaking to yet."},warn:"The text conversation is illustrative, not a real exchange."},
+{id:"s-onjob",brand:"Stepprs",p:"stepprs",title:"Customer Review on the Job",format:"Static",cats:["Static Ads"],blurb:"Proof from someone who works the same shifts.",
+ strat:{"Angle":"Social proof from someone in a relatable working situation.","Audience":"Warehouse, trades and healthcare workers.","Why it should work":"A review in the customer's own words, shown at work, makes it easy for the viewer to picture himself in it."},warn:"Any review shown in the creative must be a real, verified customer review before launch."},
+{id:"s-limp",brand:"Stepprs",p:"stepprs",title:"The Limp Home",format:"Static, sensitive-content screen",cats:["Static Ads"],blurb:"The limp home after a 12-hour shift.",
+ strat:{"Angle":"The discomfort experienced after a demanding working shift.","Audience":"Problem-aware shift workers already in pain.","Why it should work":"The blur screen makes people tap to see, and the reveal is the pain they live with every day."},warn:"Experimental concept. The sensitive-content-screen execution needs an advertising-policy review before launch."},
+{id:"s-native",brand:"Stepprs",p:"stepprs",title:"Read This If Your Feet Quit by 2 PM",format:"Long-form native ad",cats:["Long-Form Copy","Static Ads"],blurb:"A fictional narrative informed by recurring customer frustrations and research.",
+ strat:{"Angle":"You don't have worn-out feet, you have worn-out insoles. The 2 pm wall is the insole going flat, not age.","Audience":"Nurses and shift workers in their 50s on hard floors 12 hours a day, with a drawer of insoles that stopped working.","Why it should work":"It's a story built from how this audience describes the pain, and it gives the reader a test she can do tonight before it sells anything."},
+ script:{type:"text",text:NATIVE,head:"Headline: Read this if your feet quit by 2 pm"},warn:"This is a hypothetical narrative built from patterns in the persona research and competitor/category review language, not a transcription of one real customer's story."},
+{id:"u-sixcup",brand:"Ultima Replenisher",p:"ultima",title:"The Six-Cup Demonstration",format:"UGC creator brief",cats:["UGC Scripts","Storyboards","Creative Strategy"],blurb:"Six labeled glasses make the six-electrolyte argument visible.",
+ strat:{"Customer profile":"Adults 25 to 45, mostly women but men too (dads, desk workers), who care about their health but are not athletes: busy professionals, parents, and people who are always running around. They know they don't drink enough water, feel tired or foggy by the afternoon, and avoid sugary sports drinks and salty, high-sodium electrolyte packets.","Creative premise":"The creator stands behind six glasses of water, each labeled with one electrolyte, and says in one line what each one does for the body. They then show that a lot of electrolyte drinks are mostly sodium and potassium, pour all six glasses into one bottle, and introduce Ultima as the drink with all six, zero sugar and low sodium for everyday use.","Direction":"Keep it fast and rhythmic, one line per glass. Every benefit is tied to a normal day (work, the afternoon slump, winding down at night), not to workouts or building muscle."},
+ hooks:U_HOOKS,script:{type:"mixed",rows:U_SCRIPT},prod:U_PROD,claims:U_CLAIMS},
+{id:"u-mocktail",brand:"Ultima Replenisher",p:"ultima",title:"Mocktail Positioning",format:"Static",cats:["Static Ads"],blurb:"A product-focused creative exploring flavor appeal and product differentiation.",strat:{"Angle":"A product-focused creative exploring flavor appeal and product differentiation."}},
+{id:"u-habit",brand:"Ultima Replenisher",p:"ultima",title:"Habit Replacement",format:"Native-style static",cats:["Static Ads"],blurb:"A native-style concept exploring familiar everyday beverage purchases.",strat:{"Angle":"A native-style concept exploring familiar everyday beverage purchases."}},
+{id:"sg-apology",brand:"Spacegoods",p:"spacegoods",title:"An Apology to Your Local Coffee Shop",format:"Native Notes-app static",cats:["Static Ads","Creative Strategy"],blurb:"Turning an everyday habit into a humorous buying argument.",
+ strat:{"Audience":"Office workers who go out for a second flat white at 3pm because they're knackered.","Messaging angle":"Swap from a habit. A lot of people are switching to Rainbow Dust and they're not getting the 3pm crash anymore.","Creative premise":"An unexpected apology from the brand to coffee shops for attracting their regular afternoon customers. The concept introduces the product through humor and a familiar daily routine."}},
+{id:"sg-swap",brand:"Spacegoods",p:"spacegoods",title:"Cutting Down Failed. Swapping Works.",format:"Instagram Story-style static",cats:["Static Ads","Creative Strategy"],blurb:"Speaking to people who have already tried reducing their coffee consumption.",
+ strat:{"Audience":"People on 4 to 6 coffees a day with palpitations, brain fog and no motivation, who've already tried cutting down but it didn't work.","Messaging angle":"Social proof through a customer review.","Creative angle":"Present an alternative to an established habit rather than asking customers to abandon the habit entirely."},warn:"Any customer testimonial or conversation shown is illustrative and must be replaced with a verified review before launch."},
+{id:"sg-lied",brand:"Spacegoods",p:"spacegoods",title:"We Lied in Our Ads",format:"Founder-led video",cats:["Founder-Led Ads","Storyboards"],blurb:"A two-founder conversation designed to interrupt the scroll with an unexpected opening.",
+ strat:{"Creative premise":"A two-founder conversation using an unexpected opening to introduce the product's proposed buying arguments.","Buying arguments":"Replaces coffee and energy drinks, tastes good, the offer, and a 60-day money-back guarantee, each one set up as a 'lie' the other founder corrects."},
+ script:{type:"board",rows:LIED},warn:"The promotional claims, inventory statements, customer reviews and guarantee language must be confirmed before commercial use."}
+];
+const EXIST=[
+ {t:"Existing Ad #1: The Egg Drop Demonstration",f:"Product demonstration and comparison.",a:"Showing a cushioning difference between Stepprs and competing insoles through an egg-drop demonstration.",l:"Solution aware.",o:"The demonstration establishes a visual comparison before explaining the product benefits. It turns the cushioning claim into something the viewer can observe.",
+  full:"Hook: A hand drops eggs onto different insoles, with eggs breaking around different pairs before Stepprs insoles become the focus.\nCore message: Stepprs is positioned as providing better cushioning through shock absorption and massage points, making running, working, and spending the day on your feet more comfortable.\nWhy it works: Dropping eggs on insoles grabs attention and makes people curious about what's going on. The repeated drops set up the comparison before the pitch starts, so the cushioning claim has something concrete to point back to. The 90-day money-back guarantee handles the last doubt: will they work for my feet?\nMy notes: The strongest part is dropping eggs on insoles. It's creative and unique, and the video looks like something people would see in their Instagram or TikTok feed. The guarantee then handles a separate objection: even if the demonstration looks convincing, will the product work for my feet?"},
+ {t:"Existing Ad #2: Finish 12 Hour Shifts With Zero Foot Pain",f:"Headline-led static.",a:"Comfort throughout long working shifts.",l:"Problem aware.",o:"The phrase \"12 hour shifts\" creates immediate relevance for a specific customer situation before communicating the desired outcome.",
+  full:"Why it works: \"12 hour shifts\" names a specific situation, so someone working those hours knows right away the ad is for them. \"ZERO FOOT PAIN\" states the result plainly, while the warehouse background and the soft white spheres show the work context and the cushioning. The 5 stars and \"trusted by 200,000+\" add proof after the headline has done its job.\nMy notes: The word \"finish\" also directs attention toward the end of the working day, when accumulated discomfort may matter most. The white spheres suggest softness and support the \"walking on clouds\" positioning, and the warehouse supplies context without needing a person in the image."},
+ {t:"Existing Ad #3: My 14 Hour Shift Really Just Felt Like 2",f:"B-roll mashup with voiceover.",a:"Comfort, comparative value and promotional urgency.",l:"Solution aware.",o:"The text overlay communicates the desired experience while the voiceover expands the argument through price, compatibility and purchase reassurance.\nThe difference between the 14-hour text overlay and the 12-hour relief claim also deserves investigation.",
+  full:"Hook: The screen reads \"my 14 hour shift really just felt like 2 Money well spent\" while a person removes their shoe and displays the Stepprs insole. Then the spoken hook begins: \"Only two days left until we have to sell everything.\"\nWhy it works: The text hook does two jobs: a before/after (\"felt like 2\") and a value judgment (\"Money well spent\") that answers \"is it worth it\" before the pitch starts. The voiceover goes straight into urgency (two days left, up to 60% off), then builds trust with the founder story, a competitor callout and the fit-any-shoe claim. It closes on the 90-day trial and no-questions-asked refund, which is the real risk reversal.\nWhat seems to be working: sorted by impressions, the egg demo ranks #1, the static #3 and the shift video #5."}];
+const YT=[["The YouTube Ad Script V1.0",`Let me let you in on a little secret here, all of these property gurus that you see online are talking complete shit.
+Because let's say you want to start making £10k/month in passive income in the next 2 years, most of what you'll find promoted to you from online property gurus is completely fictitious.
+They'll tell you that you can invest in property with no money down…
+However, what they're hiding from you is the fact that it'll take you years to even invest in your first property, which isn't a wise approach to a property business.
+Because if you're anything like me, back when I was working in corporate, I was trading my time for hard earned money, I was feeling completely unfulfilled, it even got to the point where hitting the snooze button became a habit.
+But I couldn't quit my job since I had no secondary income to support my family with.
+All I wanted was to work on something that gave me fulfillment and made 6 figures a year in passive income at the same time…
+Something that will give me the free time to spend with my family, to travel, to never miss the precious time spent with my kids growing up, and simply, provide the luxury to take care of my family in the best way possible.
+And if you too have similar aspirations, what you're about to hear is probably not what you want to hear, but you can never build a long-term property portfolio with no money down.
+My name is [name withheld], and for the last 10 years, I've been investing in property, I've been able to grow my property business to over £100k/month, and I've helped over 300 of my clients start and grow their property portfolio upto £10k/month in passive income.
+And of course, I didn't start with no money down, I had to use my personal savings and equity from my own home alongside my dad's pension, but it definitely worked out since I grew my portfolio back then to 6 figures in under a year.
+So please, don't follow the traditional marketing strategies from property gurus whose only goal is to get you on a webinar or to an in person event to then sell you their expensive programs without having your best interests in mind.
+This isn't me being unfair to anyone or calling anyone out, I'm just telling you what actually goes around and why my approach is different.
+Because the secret to building a long-term property portfolio is to learn how to leverage your money in assets specific to your individual goals which is repeatable and then to pay as little taxes as possible.
+That's the secret sauce of every big player you see nowadays, they don't pay much in taxes.
+It's also the same reason why most of my clients get to £10k/month in passive income in the first 2 years, that way they actually get to keep most of what they make, which is something they're very happy about.
+People like Louis who bought all of his new properties inside of a family investment company, so that he could offset all of his inheritance tax, income tax and capital gains tax. He was also able to fund his childrens private school fees out of the profits from his property portfolio completely tax free.
+Or Daniel, who we've helped go from zero to seven properties within 24 months.
+And people like Marie who became financially independent from her very first property.
+And if you're thinking that right now isn't the right time for you to start, listen to this…
+Most of my clients didn't quit their corporate jobs to build their portfolios, they only resigned once they were comfortable enough to move on to the next step of their lives, and I believe their portfolio producing more income than their corporate job is a big part of that decision. (light laugh)
+Now, if you're curious to find out how to do that, and how so many of my clients started making £10k/month in passive income in less than 2 years, then click the link above, below, or somewhere around this video to get instant access to my free case study where I'll show you everything you need to build a long term property portfolio without paying huge property taxes.
+And to be honest with you, this isn't a webinar, you won't sit through 2 hours of my personal story, followed by an obvious pitch selling an expensive program or trying to get you along to an in-person event, in fact, there's nothing to buy on this page.
+You'll simply gain access to my case study where you'll discover how to build a long-term property portfolio and how I used a fortune 500 company's strategy to scale my property portfolio in record time.
+I'm simply pulling back the curtain showing you how I did it, how my students have done it and ultimately how you too can generate a 6 figure passive income using these methods to grow your property portfolio.
+Now you might be thinking what's the catch, right?
+Well to be completely transparent with you, the catch is this…
+Most people who go through this free case study end up loving the materials inside, and they simply ask to personally work with me.
+I'm not saying you have to, but if you want to there's definitely an opportunity to work closely with me.
+Who knows, maybe you'll be my next success story?
+If that's fair enough, click the link above, below or somewhere around this video to get instant access.
+I'll see you on the other side`],["The YouTube Ad Script V2.0",`Stop.
+Let me show you how you can legally pay little to no tax if you're starting or scaling a property portfolio.
+Now this is for you if taxes have been eating most of your profits, stopping you from scaling. Or if you've wanted to get into property but always feared the taxman would walk off with most of your hard-earned money.
+If you don't know me, I'm [name withheld]. I've been in property for 16 years. In that time, I've built a multi-million-pound portfolio and helped more than 300 high-earning professionals just like you build a passive income of £10K+ a month, paying little to no tax, within their first 12 to 24 months of working with me.
+Right, with that out of the way, here's how to start and grow a property portfolio paying little to no tax.
+One of the biggest mistakes I see investors make is owning properties in their own name.
+Back in 2016, Section 24 came into effect. It penalised higher-rate taxpayers who held property in their own name rather than in a company structure.
+In other words, properties in your own name are a tax liability.
+You can no longer offset your mortgage interest, so you're taxed 40% on your gross rental income. It's like pouring money into a bucket with a hole in the bottom, and the government's standing underneath with a cup.
+Now my team and I, with over 36 years of experience, help property investors create a tax-efficient strategy that enables them to pay no capital gains tax, no inheritance tax and no income tax.
+And no, this isn't tax evasion or some dodgy loophole. It's 100% legal and ethical.
+If that sounds like something you want to know more about, you'll love this training. It's a deeper dive into the 3 steps I used to build a multi-million-pound property portfolio with a bucket that doesn't leak, so every pound that goes in stays in
+And here's why you can't afford to put it off
+1. You'll learn the #1 skill for finding tenants on demand, all year round, in any market, so you see consistent cash flow every month
+2. You'll learn how to structure your property investments properly, so your rent ends up in your pocket, not the taxman's.
+3. How I, and most successful property investors, use financial leverage to 10x our portfolios and live life on our own terms.
+And this isn't one of those trainings where you sit through a pep talk. You get instant access to an on-demand training you can watch as many times as you like and share with your partner or your team.
+I figured the best way to show you I can help is to actually help you. That's exactly what this training does.
+So if you're serious about starting or scaling your property portfolio while paying £0 in tax, click the link near this video. You'll see a button. Click it, and you'll get instant access to the training.
+See you inside.`],["The YouTube Ad Script V3.0",`If you want to build a property portfolio and earn passive income every month without paying huge property taxes, then you definitely need to check out my free wealth builder case study by clicking the button below.
+This is perfect for anyone who's already investing in properties or thinking of starting a property portfolio but doesn't know how to get started…
+My name is [name withheld] and I've helped over 300 people just like you achieve financial freedom through property
+People like Stephen who we helped flip a property with £175,000 profit…
+Or Marie who recently purchased her first property and started making the passive income that she always desired…
+Or Joe who has now successfully completed on 3 properties and is building his own property portfolio…
+And they did all of this without paying enormous property taxes, they actually got to keep their hard-earned cash in their pockets…
+And if you too want to learn how to grow a property portfolio without paying huge property taxes, then you need to check out my free property wealth-building case study now.
+This case study teaches you my secret Wealth Creation Formula that will help you to start and grow a property portfolio that produces profits in all environments for life.
+But I don't have much time to go through all of the details right here, so if you're still not convinced that this will work for you…
+Let me talk to you about Nicky, who within 24 hours of running an ad, booked in 7 viewings for her property…
+Or Rachel who was over £15k in debt, but now, has fully paid off her debt, and she now holds control over her own financial life…
+You see, the reason why this wealth creation formula works so well is that it doesn't matter how much money you make, or how many properties you own, it all comes down to how much money you keep, you could own 3 properties and earn more passive income than someone who owns 20 just because you deal with taxes in a more strategic way…
+That's how seasoned investors created their wealth, and that's exactly what I'll show you inside this free case study…
+So if you're interested in my wealth-building formula where you can make passive income without paying huge property taxes, go ahead and click the link below to gain access to my case study. One more thing, the case study is completely free and there will be no sales pitch at the end, thanks for watching this video and enjoy your instant access…`]];
+
+const IMG={"s-review2yr":"img/stepprs-two-year-review.jpg","s-clock":"img/stepprs-clock-in.jpg","s-dad":"img/stepprs-gift-dad.jpg","s-onjob":"img/stepprs-on-the-job.jpg","s-limp":"img/stepprs-limp-home.jpg","s-native":"img/stepprs-native-2pm.jpg","u-sixcup":"img/ultima-six-cups.jpg","u-mocktail":"img/ultima-mocktail.jpg","u-habit":"img/ultima-habit.jpg","sg-swap":"img/spacegoods-swap.jpg","sg-apology":"img/spacegoods-apology.jpg"};
+const byId=Object.fromEntries(C.map(c=>[c.id,c]));
+
+/* YouTube ads that ran */
+const YTC=[
+ {id:"yt-tax",yt:1,title:"Pay Little to No Tax, Legally",format:"YouTube ad · 3:37",kpi:"4.34M impressions · £35.9K spend",cs:"cs-2",hook:"Stop. Let me show you how you can legally pay little to no tax..."},
+ {id:"yt-guru",yt:0,title:"The Gurus Are Lying to You",format:"YouTube ad · 5:53",kpi:"1.81M impressions · £9.1K spend",cs:"cs-3",hook:"All of these property gurus that you see online are talking complete shit."},
+ {id:"yt-wealth",yt:2,title:"The Free Wealth Builder Case Study",format:"YouTube ad · 2:48",kpi:"306K impressions · £2.9K spend",hook:"If you want to build a property portfolio and earn passive income every month..."}
+];
+
+const GROUPS=[
+ {t:"YouTube ads",d:"Ran on real budgets for a high-ticket property education business. Numbers from the Google Ads video report.",items:YTC.map(y=>({kind:"yt",...y}))},
+ {t:"Static ads",d:"Spec work for DTC brands.",items:["s-clock","s-dad","s-onjob","s-review2yr","s-limp","u-mocktail","u-habit","sg-apology","sg-swap"].map(id=>({kind:"c",id}))},
+ {t:"Video scripts",d:"UGC, AI animation and founder-led. Spec work, with hooks to test and the full script.",items:["s-flat","s-heel","u-sixcup","sg-lied"].map(id=>({kind:"c",id}))},
+ {t:"Long-form native",d:"A story-led native ad. Spec work.",items:[{kind:"c",id:"s-native"}]},
+ {t:"Ad breakdowns",d:"Other brands' ads, taken apart to find what's working and what's missing.",wide:1,items:[{kind:"bd"}]}
+];
+
+const vidFace=c=>{const h=c.script&&c.script.type==='board'?c.script.rows[0][0]:(c.hooks?c.hooks[0]:c.title);return `<div class="tx"><span class="f">${esc(c.format)}</span><span class="h">"${esc(h)}"</span><span class="s">Hooks, script and strategy inside →</span></div>`};
+function cardHTML(it){
+  if(it.kind==='yt')return `<button class="card" data-yt-open="${it.id}"><div class="tx yt"><span class="f">${esc(it.format)}</span><span class="h">"${esc(it.hook)}"</span><span class="s">${it.cs?'Full case study →':'Read the script →'}</span></div><div class="c"><b>${esc(it.title)}</b><span class="m"><span class="ran">Ran</span>Property education</span><span class="kpi">${esc(it.kpi)}</span></div></button>`;
+  if(it.kind==='bd')return `<button class="card" data-bd><div class="im" style="aspect-ratio:16/10;display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:#000">${["img/stepprs-existing-egg.jpg","img/stepprs-existing-12hr.jpg","img/stepprs-existing-14hr.jpg"].map(s=>`<img src="${s}" alt="" loading="lazy">`).join('')}</div><div class="c"><b>Stepprs: 3 of their ads, broken down</b><span class="m">Format, angle, awareness level and what's missing</span></div></button>`;
+  const c=byId[it.id];
+  const face=IMG[c.id]?`<div class="im"><img src="${esc(IMG[c.id])}" alt="${esc(c.title)}, ${esc(c.format)}" loading="lazy"></div>`:vidFace(c);
+  return `<button class="card" data-open="${c.id}">${face}<div class="c"><b>${esc(c.title)}</b><span class="m"><span class="spec">Spec</span>${esc(c.brand)} · ${esc(c.format)}</span></div></button>`;
+}
+document.getElementById('groups').innerHTML=GROUPS.map(g=>`<div class="group"><div class="ghead"><h3>${esc(g.t)}</h3><span class="n">${g.items.length}</span><p>${esc(g.d)}</p></div><div class="grid${g.wide?' wide':''}">${g.items.map(cardHTML).join('')}</div></div>`).join('');
+
+document.querySelectorAll('[data-yt]').forEach(el=>{el.innerHTML=P(YT[+el.dataset.yt][1])});
+
+/* dialog renderers */
+function scriptHTML(s){
+  if(!s)return '';
+  if(s.type==='cast')return `<div class="scr">${s.rows.map(([w,t])=>`<span class="who">${esc(w)}</span>\n${P(t)}`).join('\n\n')}</div>`;
+  if(s.type==='text')return `${s.head?`<p><b>${esc(s.head)}</b></p>`:''}<div class="scr">${P(s.text)}</div>`;
+  if(s.type==='mixed')return `<p class="small">Spoken lines in normal type. Directions in grey italics.</p><div class="scr">${s.rows.map(([k,t])=>k==='d'?`<span class="dirn">(${esc(t)})</span>`:esc(t)).join('\n')}</div>`;
+  if(s.type==='board')return `<table class="sb"><thead><tr><th>Spoken copy</th><th>Visual direction</th><th>On-screen text</th></tr></thead><tbody>${s.rows.map(r=>`<tr><td data-l="Spoken copy">${esc(r[0])}</td><td data-l="Visual direction">${esc(r[1])}</td><td data-l="On-screen text">${esc(r[2])}</td></tr>`).join('')}</tbody></table>`;
+}
+const cd=document.getElementById('cd'),lb=document.getElementById('lb');
+let lastFocus=null;
+function openDlg(d){lastFocus=document.activeElement;d.showModal();d.querySelector('.db').scrollTop=0;d.scrollTop=0}
+function openCreative(id){
+  const c=byId[id];
+  document.getElementById('cd-tag').innerHTML=`<span class="spec">Spec work</span>`;
+  document.getElementById('cd-t').textContent=c.title;
+  document.getElementById('cd-m').textContent=`${c.brand} · ${c.format}`;
+  let h=`<div class="dgrid"><div class="pv">${IMG[c.id]?`<img src="${esc(IMG[c.id])}" alt="${esc(c.title)}">`:vidFace(c)}</div><div>`;
+  h+=`<p class="small" style="margin-top:0">${esc(c.blurb)}</p>`;
+  h+=Object.entries(c.strat||{}).map(([k,v])=>`<p class="kv"><b>${esc(k)}</b>${esc(v)}</p>`).join('');
+  h+=`</div></div>`;
+  if(c.hooks)h+=`<h4>Hooks to test</h4>${c.hookNote?`<p class="small">${esc(c.hookNote)}</p>`:''}<ol>${c.hooks.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`;
+  if(c.script)h+=`<h4>${c.script.type==='board'?'Storyboard':c.id==='s-native'?'Full native copy':'Full script'}</h4>${scriptHTML(c.script)}`;
+  if(c.prod)h+=`<h4>Production brief</h4>${c.prod.replace(/<div class="miss">[\s\S]*?<\/div>/,'')}`;
+  if(c.claims)h+=`<h4>Claims rules for the creator</h4>${c.claims}`;
+  if(c.warn)h+=`<p class="note">${esc(c.warn)}</p>`;
+  document.getElementById('cd-b').innerHTML=h;openDlg(cd);
+}
+function openYT(id){
+  const y=YTC.find(x=>x.id===id);
+  if(y.cs){document.getElementById(y.cs).scrollIntoView();const d=document.querySelector('#'+y.cs+' details.ad');if(d)d.open=true;return}
+  document.getElementById('cd-tag').innerHTML=`<span class="ran">Ran on YouTube</span>`;
+  document.getElementById('cd-t').textContent=y.title;
+  document.getElementById('cd-m').textContent=`${y.format} · ${y.kpi}`;
+  document.getElementById('cd-b').innerHTML=`<p class="small" style="margin-top:0">Row 7 of the same Google Ads video report: 306,076 impressions, 48,056 views, £2,869.75 in spend.</p><h4>Full script</h4><div class="scr">${P(YT[y.yt][1])}</div><p class="note">Client and customer names left as written in the original script. The client's own name is withheld under NDA.</p>`;
+  openDlg(cd);
+}
+function openBD(){
+  const imgs=["img/stepprs-existing-egg.jpg","img/stepprs-existing-12hr.jpg","img/stepprs-existing-14hr.jpg"];
+  document.getElementById('cd-tag').innerHTML=`<span class="spec">Breakdown</span>`;
+  document.getElementById('cd-t').textContent="Stepprs: 3 of their ads, broken down";
+  document.getElementById('cd-m').textContent="These are Stepprs' own ads, not mine. I took them apart.";
+  document.getElementById('cd-b').innerHTML=EXIST.map((e,i)=>`<div class="bd"><h3>${esc(e.t)}</h3><div class="row"><img src="${imgs[i]}" alt="${esc(e.t)} (Stepprs' own ad)" loading="lazy"><div><p class="kv"><b>Format</b>${esc(e.f)}</p><p class="kv"><b>Primary angle</b>${esc(e.a)}</p><p class="kv"><b>Awareness level</b>${esc(e.l)}</p><p class="kv"><b>Observation</b>${P(e.o)}</p><p class="kv"><b>Full analysis</b>${P(e.full)}</p></div></div></div>`).join('')+`<h4>What I found</h4><p>All three sell the same promise: your feet feel better after hours on them. The formats change, the argument mostly doesn't. That leaves a lot of room for other objections and other buyers, which is where my Stepprs concepts come from.</p>`;
+  openDlg(cd);
+}
+document.addEventListener('click',e=>{
+  const o=e.target.closest('[data-open]');if(o){openCreative(o.dataset.open);return}
+  const y=e.target.closest('[data-yt-open]');if(y){openYT(y.dataset.ytOpen);return}
+  if(e.target.closest('[data-bd]')){openBD();return}
+  const z=e.target.closest('[data-zoom]');if(z){document.getElementById('lb-i').src=z.dataset.zoom;document.getElementById('lb-i').alt=z.dataset.alt||'';document.getElementById('lb-c').textContent=z.dataset.alt||'';openDlg(lb);return}
+  const cp=e.target.closest('[data-copy]');if(cp){const t=cp.dataset.copy;const done=()=>{const o=cp.textContent;cp.textContent='Copied';setTimeout(()=>cp.textContent=o,1400)};try{navigator.clipboard.writeText(t).then(done,()=>{window.prompt('Copy:',t)})}catch(_){window.prompt('Copy:',t)}return}
+  if(e.target.closest('[data-close]')){e.target.closest('dialog').close();return}
+  if(e.target.tagName==='DIALOG')e.target.close();
+});
+[cd,lb].forEach(d=>d.addEventListener('close',()=>{if(lastFocus)lastFocus.focus()}));
+}
+</script>
+</body>
+</html>
